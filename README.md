@@ -1,2 +1,2 @@
-# Data-Science-Programming-Language-Course-Project-Houses-price
+# Data-Science-Programming-Language-Course-Houses-price
 Using Pandas, NumPy, and OOP, this project analyzes Kaggle housing data through an end-to-end pipeline to uncover how key property characteristics drive selling prices.
